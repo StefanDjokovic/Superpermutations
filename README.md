@@ -1,5 +1,7 @@
 # Superpermutations
 
+> **2026 Update ($n = 7$ Lower-Bound Attempts Log):** See [`attempts/`](attempts/README.md) ([`n7.md`](attempts/n7.md) and [`attempts.tsv`](attempts/attempts.tsv)) for an exhaustive log of 60 approaches tried, proved, optimized, refuted, and proposed in our $S(7) \ge 5{,}900$ Lean 4 formalization & speedup campaign (`PR #1` → `ULTRA v2` → `v3.0` / `V3K_Apex`), including a `double_checked` verification column.
+
 Inspired by [Matt Parker's video](https://www.youtube.com/watch?v=OZzIvl1tbPo) I decided to give a go to the "shortest superpermutation problem".
 
 
